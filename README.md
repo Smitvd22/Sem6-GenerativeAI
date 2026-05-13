@@ -33,7 +33,7 @@ Lab 3/
 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Smitvd22/Sem6-GenerativeAI.git
 ```
 
 2. Open the project folder in VS Code
