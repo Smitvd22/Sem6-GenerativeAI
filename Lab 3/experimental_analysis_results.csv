@@ -1,0 +1,7 @@
+Experiment,Variant,Final G Loss,Reconstruction MSE,FID Score,Visual Notes,Stability
+Baseline WGAN,Weight Clipping,0.8309,N/A,69.74,Sharp but may have mode collapse,Moderate
+"WGAN-GP (λ=10, iter=5)",Gradient Penalty,-2.2296,N/A,18.69,"Cleaner, diverse samples",Good
+Inversion GAN (Task 3),With Encoder,N/A,119.618743,N/A,Good reconstruction quality,Good
+BiGAN (Task 4),Bidirectional,N/A,N/A,N/A,Cycle consistent (if properly trained),Good
+"WGAN-GP (λ=5, iter=5)",Lower GP,-2.8331,N/A,N/A,Less stable training,Fair
+"WGAN-GP (λ=10, iter=3)",Fewer Iterations,-4.3647,N/A,N/A,Faster but potentially lower quality,Fair
